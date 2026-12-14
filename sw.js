@@ -1,4 +1,4 @@
-const CACHE = 'hio-eval-v1';
+const CACHE = 'hio-eval-v2';
 const SHELL = ['./', './index.html', './main.js', './main.css', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
